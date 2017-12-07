@@ -12,5 +12,5 @@ The following modules are personal helpers for my projects.  They are really 'cu
 
 init_logger.py
 ***************
-Using the standard 'logging' library
+Using the standard ``logging`` library
 

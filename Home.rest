@@ -2,6 +2,8 @@ Welcome to the ppt_utils wiki!
 ==============================
 
 .. image:: wiki/images/python.png
+   :scale: 25
+   :alt: python logo
 
 ![Ciao](wiki/images/python.png)
 

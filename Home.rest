@@ -6,8 +6,9 @@ Welcome to the ppt_utils wiki!
    :width: 100
    :scale: 25
    :alt: python logo
+   :align: center
 
-The following modules are personal helpers for my projects.  They are reallu 'custom-made', with the behaviours that I am looking for and that I am sure are very specific and will not suit most people. However maybe some of the code will help in using the standard libraries involved.
+The following modules are personal helpers for my projects.  They are really 'custom-made', with the behaviours that I am looking for and that I am sure are very specific and will not suit most people. However maybe some of the code will help in using the standard libraries involved.
 
 init_logger.py
 ***************

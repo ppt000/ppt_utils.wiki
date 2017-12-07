@@ -1,7 +1,7 @@
 Welcome to the ppt_utils wiki!
 ==============================
 
-.. image:: images/python.png
+.. image:: wiki/images/python.png
 
 ![Ciao](wiki/images/python.png)
 

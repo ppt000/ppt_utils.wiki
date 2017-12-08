@@ -12,4 +12,5 @@ The following modules are personal helpers for my projects.  They are really 'cu
 
 init_logger.py
 ***************
+[init_logger.py](wiki/init_logger)
 A function to initialise the 'root' logger of an application.

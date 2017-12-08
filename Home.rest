@@ -10,8 +10,8 @@ Welcome to the ppt_utils wiki!
 
 The following modules are personal helpers for my projects.  They are really 'custom-made', with the behaviours that I am looking for and that I am sure are very specific and will not suit most people. However maybe some of the code will help in using the standard libraries involved.
 
-init_logger.py_
+init_logger.py_:
 .. _init_logger.py: wiki/init_logger.py
 
-: A function to initialise the 'root' logger of an application.
+A function to initialise the 'root' logger of an application.
 

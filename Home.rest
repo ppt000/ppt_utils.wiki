@@ -12,10 +12,4 @@ The following modules are personal helpers for my projects.  They are really 'cu
 
 init_logger.py
 ***************
-Using the standard ``logging`` library, it still takes a lot of boilerplate code to set up the right handlers, so I decided to house that in an initialisation function.  In that case, the function receives the actual logger instance already created by the calling module, and not something returned by the ``getLogger`` method of the standard library.  I think this way is clearer.
-The logger is provided with 3 handlers:
-
-1. a 'standard' handler to send important messages to the system (they will go to the standard outputs, syslog, journald, depending on the configurations); this handler should always work.
-2. a file handler with rotating files, that will be implemented only if the parameters passed are correct, otherwise it just passes.
-3. an email handler for the critical messages, also only implemented if the parameters are correct.
-
+A function to initialise the 'root' logger of an application.

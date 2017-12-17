@@ -17,3 +17,5 @@ The following modules are personal helpers for my projects.  They are really 'cu
 - load_config_: A function to load the configuration of an application.
 
 .. _load_config: wiki/load_config
+
+[[link to init_logger|wiki/init_logger]]

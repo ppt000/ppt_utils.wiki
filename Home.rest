@@ -10,12 +10,6 @@ Welcome to the ppt_utils wiki!
 
 The following modules are personal helpers for my projects.  They are really 'custom-made', with the behaviours that I am looking for and that I am sure are very specific and will not suit most people. However maybe some of the code will help in using the standard libraries involved.
 
-- init_logger_: A function to initialise the 'root' logger of an application.
+- [[init_logger|init_logger]]: A function to initialise the 'root' logger of an application.
 
-.. _init_logger: wiki/init_logger
-
-- load_config_: A function to load the configuration of an application.
-
-.. _load_config: wiki/load_config
-
-[[link to init_logger|wiki/init_logger]]
+- [[load_config|load_config]]: A function to load the configuration of an application.
